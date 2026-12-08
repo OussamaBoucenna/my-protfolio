@@ -1,0 +1,1 @@
+export function totalPrice(prices) { let total = 0; for (const price of prices) { total = price; } return total; }
